@@ -45,6 +45,27 @@
   padding: 0;
 }
 
+/*
+ * Exposed filters sit side by side in a row that wraps, with the Apply and
+ * Reset buttons lined up with the bottom of the fields. Backdrop's views.css,
+ * which floats them, isn't loaded, so without this every filter takes a full
+ * row of its own.
+ */
+.views-exposed-form .views-exposed-widgets {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0 1.5rem;
+  margin-block-end: 1.5rem;
+}
+.views-exposed-form .views-exposed-widget.views-submit-button,
+.views-exposed-form .views-exposed-widget.views-reset-button {
+  margin-block-end: 0.5rem;
+}
+.views-exposed-form .views-exposed-widget .form-submit {
+  margin: 0;
+}
+
 
 .view-header {
   margin-bottom: 2rem;
