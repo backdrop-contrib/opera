@@ -69,6 +69,17 @@ a:active {
   text-decoration: none;
 }
 
+/* Tree-style menus (the core default for the main menu block) have no
+ * .menu-dropdown class, so give their links the same white-on-primary look.
+ * All levels are shown inline in this style, so every link uses primary-text. */
+.l-header .block-system-main-menu .menu-tree a,
+.l-header .block-system-main-menu .menu-tree a:hover,
+.l-header .block-system-main-menu .menu-tree a:focus,
+.l-header .block-system-main-menu .menu-tree a:active {
+  color: var(--color-primary-text, #ffffff);
+  text-decoration: none;
+}
+
 /* Dropdown menus */
 @media (min-width: 48em) {
   .js .menu-dropdown > li:hover {
