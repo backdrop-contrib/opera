@@ -76,12 +76,12 @@ manage all visual configuration. From a single admin page you can change:
   bar and footer
 - **Secondary / Accent Color** — the highlight bar color used on nav menu hover states,
   independent of link colors
-- **Buttons** — background, text, hover, border radius, and text transform
+- **Buttons** — background, text, hover, border radius, and text transform (a `button-small` size is also provided for buttons in tables and lists)
 - **Links** — color, hover color, visited color, and underline behavior
 - **Typography** — heading and body font families, with Google Fonts support built in
 - **Hero Blocks** — colors for hero blocks without a custom image
 - **Cards, Tables & Panels** — one background color for cards, teasers, table header rows and form panels (automatic: a tint of the primary color until you choose one), plus card text color and corner radius for cards and teasers
-- **Block Color Sets** — up to 8 background colors for cycling front-page blocks. Text and
+- **Block Color Sets** — background colors for the front-page blocks (up to 9, set by the block count above). Text and
   link colors are calculated automatically based on whether the background is light or dark.
 
 Changes are reflected in a live preview alongside the form — no page reload required.
@@ -160,9 +160,12 @@ container constraint as usual.
 
 ### Front page (Boxton layout)
 - First content block: always white background, standard link colors
-- Subsequent content blocks: cycle through your configured color sets (2–8 sets, configurable
-  in theme settings)
-- Color sequencing is controlled by the **Color sequence length** setting
+- Subsequent content blocks: each gets its own background color from the Block Color Sets in
+  Design Tokens
+- The **How many blocks do you expect in the Content region of your front page?** setting
+  (1–9, at **Appearance > Settings > Opera**) controls how many color slots appear in Design
+  Tokens. Blocks beyond that number have no background color; for more than 9 blocks use the
+  Configurable Block Styles module
 
 ### Block color sets
 Each color set is defined by a single background color. Text and link colors are
