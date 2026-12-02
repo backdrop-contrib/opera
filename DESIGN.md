@@ -115,7 +115,7 @@ The layout templates use `<div class="l-header-inner">` with **no container clas
 
 The nav bar color is applied directly to `.block-system-main-menu` in `header.css`. Because that block is full-width (no outer container), its background extends edge-to-edge.
 
-**Critical:** Never add `container` or `container-fluid` back to `.l-header-inner`. That would constrain both blocks together and break the two-bar split.
+**Critical:** Never add `container` or `container-fluid` back to `.l-header-inner`. That would constrain both blocks together and break the two-bar split. Layouts that Opera has no template for (contrib and custom layouts such as Harris Flexible) still output those classes, so `css/component/header.css` neutralizes them on `.l-header > .l-header-inner`.
 
 Both colors are Design Token–controlled: `color-header-bg` / `color-header-text` (logo bar) and `color-primary` / `color-primary-text` / `color-primary-link` (nav + footer).
 
