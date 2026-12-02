@@ -1,6 +1,11 @@
 # Opera
 
-### Need testing and feedback on the 2.x branch of Opera. This is a MAJOR rewrite with new features and will not be backward compatible.  Best when tested with https://github.com/stpaultim/design_tokens. The Design Tokens module is a possible alternative to the color module. Need feedback on this idea. 
+All current development is happening on the 2.x branch. I am using the 2.x branch on several 
+of my own sites. The 2.x branch has better CSS coverage and is designed to work with the Design 
+Tokens module https://github.com/stpaultim/design_tokens. The Design Tokens 
+module is a promising alternative to the color module with numerous new features. 
+
+This is a MAJOR rewrite with new features and will not be backward compatible.
 
 ### Read below for details.
 
@@ -12,9 +17,13 @@ and offers significant customization through the admin UI — no CSS required.
 
 ## Status
 
-Opera 2.x is under active development. The theme is functional and suitable for testing,
-feedback, and building on. Not recommended for production sites until a stable release is
-tagged. Bug reports, feature requests, and pull requests are welcome.
+Opera 2.x is still under active development. The theme is functional and suitable for testing,
+feedback, and building on. We recommend using it on production sites with caution. We will do our
+best to keep it backward compatible, but you may experience minor changes during upgrades, which
+will come often. If you install Opera and are happy with the results, you might want to avoid 
+updates until we have a totally stabile version.
+
+Bug reports, feature requests, and pull requests are welcome.
 
 ## Who is this theme for?
 
