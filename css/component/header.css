@@ -24,6 +24,23 @@
 }
 
 /**
+ * Layouts from outside core (contrib and custom layouts) still put
+ * `container container-fluid` on .l-header-inner, as the core layouts did
+ * before Opera overrode their templates. Undo it here, so the header bars run
+ * full width for every layout without an Opera template per layout.
+ * The double class beats the Bootstrap container rules at every breakpoint.
+ */
+.l-header > .l-header-inner.container,
+.l-header > .l-header-inner.container-fluid {
+  width: auto;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/**
  * Header blocks fill the full width of .l-header (no container on
  * .l-header-inner). Content inside each block is constrained by
  * .block--inner-wrapper acting as the container.
