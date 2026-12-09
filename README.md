@@ -208,8 +208,9 @@ class `opera-cards`:
 Each result becomes a card with the card background color, a border and
 rounded corners (the **Cards, Tables & Panels** tokens). If the first field is
 an image, it fills the width of the card, so choose an image style at least as
-wide as the cards. Titles in an `h2` or `h3` keep the link color after they've
-been visited. Cards in a short last row keep the same width as the others; the
+wide as the cards. A card that shows only an image (a grid of cover art, for
+example) has no space under the image. Titles in an `h2` or `h3` keep the link
+color after they've been visited. Cards in a short last row keep the same width as the others; the
 grid's minimum card width setting controls how many fit on a row.
 
 ## Sub-theming

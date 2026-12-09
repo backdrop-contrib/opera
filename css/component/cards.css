@@ -93,6 +93,14 @@
   margin: 0;
   filter: none;
 }
+/* A card that shows only an image (for example a grid of cover art) has no
+ * text under the image, so it gets no space there either. */
+.opera-cards .views-grid-box:has(> .views-field:only-child img) {
+  padding-block-end: 0;
+}
+.opera-cards .views-grid-box .views-field:only-child:has(img) {
+  margin-block-end: 0;
+}
 .opera-cards .views-grid-box h2,
 .opera-cards .views-grid-box h3 {
   margin-block: 0 0.5rem;
