@@ -16,17 +16,7 @@ using contributed modules and custom configuation to acheive some special effect
 
 ## Status
 
-We just released an beta version of this theme as we are moving closer to a stable release in the
-near future. We still need more folks to test it out and provide feedback and file bug reports. In 
-the beta stage we may still make changes that could effect end users. If you use an alpha or beta version 
-on a production site, you may not be able to upgrade without noticing some small (or even large) 
-changes on your site. 
-
-Once we issue a stabile release, we will avoid any breaking changes within minor releases. At that
-stage, all changes in minor releases will be backward compatible.
-
-Most recent release includes fixes to make it work better with the new Cards content type in default
-Backdrop installations and the new [Welcome Recipe](https://backdropcms.org/project/welcome) released by Simplo. 
+**The 1.x branch is no longer maintained and will not get new releases.** Please use Opera 2.x, which is stable, has much better CSS coverage and works with the [Design Tokens](https://backdropcms.org/project/design_tokens) module. 2.x is a major rewrite and is not backward compatible with 1.x, so test it in a safe environment or with a backup you can restore before upgrading a site. The text below describes 1.x and is kept for reference.
 
 ## Who is this theme for?
 
