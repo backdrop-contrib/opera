@@ -1,11 +1,16 @@
 # Opera
 
-All current development is happening on the 2.x branch. I am using the 2.x branch on several 
-of my own sites. The 2.x branch has better CSS coverage and is designed to work with the Design 
+All current development is happening on the 3.x branch, so we can mark the 2.x branch as stabile.
+Moving forward, the 2.x branch will only get important bug fixes or security fixes. I have been 
+using the 2.x branch on quite a few of my own sites and I feel like it's quite stabile and a 
+significant improvement over the 1.x branch. 
+
+The 2.x branch has better CSS coverage and is designed to work with the Design 
 Tokens module https://github.com/stpaultim/design_tokens. The Design Tokens 
 module is a promising alternative to the color module with numerous new features. 
 
-This is a MAJOR rewrite with new features and will not be backward compatible.
+This is a MAJOR rewrite with new features and is not backward compatible. If you would like to upgrade
+be sure to test in a safe environment or work with a backup you can restore.
 
 ### Read below for details.
 
@@ -17,11 +22,7 @@ and offers significant customization through the admin UI — no CSS required.
 
 ## Status
 
-Opera 2.x is still under active development. The theme is functional and suitable for testing,
-feedback, and building on. We recommend using it on production sites with caution. We will do our
-best to keep it backward compatible, but you may experience minor changes during upgrades, which
-will come often. If you install Opera and are happy with the results, you might want to avoid 
-updates until we have a totally stabile version.
+We are now treating Opera 2.x as stabile. 
 
 Bug reports, feature requests, and pull requests are welcome.
 
