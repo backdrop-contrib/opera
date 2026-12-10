@@ -1,252 +1,69 @@
 # Opera
 
-All current development is happening on the 3.x branch, so we can mark the 2.x branch as stabile.
-Moving forward, the 2.x branch will only get important bug fixes or security fixes. I have been 
-using the 2.x branch on quite a few of my own sites and I feel like it's quite stabile and a 
-significant improvement over the 1.x branch. 
-
-The 2.x branch has better CSS coverage and is designed to work with the Design 
-Tokens module https://github.com/stpaultim/design_tokens. The Design Tokens 
-module is a promising alternative to the color module with numerous new features. 
-
-This is a MAJOR rewrite with new features and is not backward compatible. If you would like to upgrade
-be sure to test in a safe environment or work with a backup you can restore.
-
-### Read below for details.
-
-Opera is a Backdrop CMS theme designed for sites that use stacked, full-width panels on the
-front page with alternating background colors. It is approachable for people new to Backdrop
-and offers significant customization through the admin UI — no CSS required.
+Opera is a Backdrop CMS theme for sites that use stacked, full-width panels on the front page with alternating background colors. It is approachable for people new to Backdrop and offers significant customization through the admin UI, with no CSS required.
 
 ![A screenshot of a site with stacked full width blocks and hero images.](https://simplo.site/files/opera-opera.png)
 
 ## Status
 
-We are now treating Opera 2.x as stabile. 
+Opera 2.x is stable. It is a major rewrite of 1.x with better CSS coverage and support for the [Design Tokens](https://backdropcms.org/project/design_tokens) module, and it is **not backward compatible with 1.x**. If you upgrade a site from 1.x, test it in a safe environment or with a backup you can restore.
 
-Bug reports, feature requests, and pull requests are welcome.
-
-## Who is this theme for?
-
-Opera is a good fit if you want to:
-
-- Build a front page with full-width stacked content panels in different background colors
-- Customize colors, fonts, buttons, and links through the admin UI without writing CSS
-- Use a theme that works well out of the box for a non-profit, arts organization, or
-  community site
+All new development happens on the 3.x branch. 2.x only gets important bug fixes and security fixes. Bug reports, feature requests and pull requests are welcome.
 
 ## Key features
 
-### Stacked full-width blocks
-The signature Opera layout uses Backdrop's Boxton layout on the front page. Blocks in the
-content region extend the full width of the screen with their own background colors. The
-first block is always white; subsequent blocks cycle through your chosen color sets.
-
-### Two-bar split header
-Opera uses a two-bar header: a **logo bar** above (white by default) and a **nav bar** below
-(your primary brand color). Each bar has independent color controls so the nav bar can match
-the footer while the logo area stays neutral. Both colors are Design Token–controlled.
-
-### Flexible logo
-The header supports two logo modes, configured under **Appearance > Settings > Opera**:
-
-- **Image** — upload a logo via the standard site settings
-- **Phosphor icon** — choose any icon from Backdrop's built-in Phosphor icon set by name.
-  The icon automatically inherits your header text color, so it adapts when you change your
-  color scheme. A live preview updates as you type the icon name.
-
-A **Logo size** setting (Small / Medium / Large / X-Large) controls the maximum height of
-the logo in the header bar, accommodating everything from compact icon marks to wide
-illustrated wordmarks.
-
-### Polished navigation menu
-Top-level navigation links are displayed in white semi-bold text against the primary color
-bar for strong readability. Interactive feedback includes:
-
-- A sliding accent bar that animates in on hover (color controlled by the Secondary / Accent
-  token, independent of link colors)
-- A lighter background highlight on hovered items
-- Consistent semi-bold weight and white text in dropdown sub-menus
-
-### Design Tokens integration
-Opera uses the [Design Tokens](https://backdropcms.org/project/design_tokens) module to
-manage all visual configuration. From a single admin page you can change:
-
-- **Header / Logo Bar** — background and text color for the logo bar
-- **Navigation & Footer (Primary Colors)** — background, text, and link colors for the nav
-  bar and footer
-- **Secondary / Accent Color** — the highlight bar color used on nav menu hover states,
-  independent of link colors
-- **Buttons** — background, text, hover, border radius, and text transform (a `button-small` size is also provided for buttons in tables and lists)
-- **Links** — color, hover color, visited color, and underline behavior
-- **Typography** — heading and body font families, with Google Fonts support built in
-- **Hero Blocks** — colors for hero blocks without a custom image
-- **Cards, Tables & Panels** — one background color for cards, teasers, table header rows and form panels (automatic: a tint of the primary color until you choose one), plus card text color and corner radius for cards and teasers
-- **Block Color Sets** — background colors for the front-page blocks (up to 9, set by the block count above). Text and
-  link colors are calculated automatically based on whether the background is light or dark.
-
-Changes are reflected in a live preview alongside the form — no page reload required.
-
-All of Opera's default values are written once, in `css/opera-variables.css`. Without Design Tokens the browser uses that file directly; with it, Design Tokens reads its defaults from the same file. `tokens.inc` only describes the tokens (labels, types, groups and schemes).
-
-### Preset color schemes
-Opera ships with four preset color schemes: **Opera** (deep red and gold), **Plume**
-(navy and teal), **Bright** (vivid primaries), and **Night** (dark mode feel). Applying
-a scheme populates all color fields at once. Modifying any value after applying a scheme
-marks it as Custom.
-
-### Accessibility
-The Design Tokens admin page shows WCAG contrast ratio badges next to each text color
-field, updated in real time as colors change. Text and link colors for colored blocks are
-auto-calculated using the WCAG luminance threshold so they always meet AA contrast
-requirements against their background.
+- **Stacked full-width blocks.** On the front page, Backdrop's Boxton layout lets blocks in the content region run the full width of the screen, each with its own background color. The first block is always white.
+- **Two-bar split header.** A logo bar above and a nav bar below, each with its own colors. The logo can be an uploaded image or any Phosphor icon, with a Logo size setting (**Appearance > Settings > Opera**).
+- **Design Tokens integration.** Colors, buttons, links, fonts (with Google Fonts support), hero blocks, cards, tables and panels, and up to 9 front-page block color sets are managed on one admin page with a live preview. Text and link colors for colored blocks are calculated automatically, and the admin page shows WCAG contrast badges.
+- **Preset color schemes.** Opera, Plume, Bright and Night. Applying one fills in all the colors; changing any value afterward marks the scheme as Custom.
+- **Collapsible sidebars.** Opera's sidebar layouts leave out empty sidebar regions, so the main content grows to fill the space.
+- **Small buttons.** A `button-small` size for buttons in tables and lists.
 
 ## Requirements
 
 - Backdrop CMS 1.x
+- Recommended: the [Design Tokens](https://backdropcms.org/project/design_tokens) module with its `design_tokens_color` and `design_tokens_font` sub-modules. Opera works without it, using its built-in default styles, but custom colors and fonts need Design Tokens.
 
-The [Design Tokens](https://backdropcms.org/project/design_tokens) module and its
-`design_tokens_color` and `design_tokens_font` sub-modules are strongly recommended. Opera
-works without them using its built-in default styles, but full color and font customization
-requires Design Tokens.
-
-This version of Opera keeps its default values only in `css/opera-variables.css`, so it needs a Design Tokens release that reads defaults from the theme's variables file (newer than 1.x-1.0.0-beta001). Update both together.
+Opera keeps its default values only in `css/opera-variables.css`, so it needs a Design Tokens release that reads defaults from the theme's variables file (newer than 1.x-1.0.0-beta001). Update both together.
 
 ## Setup
 
 1. Set Opera as your default theme at **Appearance**.
-2. Install and enable the Design Tokens module and its `design_tokens_color` and
-   `design_tokens_font` sub-modules at **Functionality > Modules**.
-3. Configure your site's appearance at **Appearance > Design Tokens > Opera**.
-4. Set your front page to use the **Boxton** layout at **Structure > Layouts**.
-5. Add blocks to the Boxton layout's content region — they will automatically receive
-   cycling background colors.
+2. Enable Design Tokens and its `design_tokens_color` and `design_tokens_font` sub-modules at **Functionality > Modules**.
+3. Configure colors and fonts at **Appearance > Design Tokens > Opera**.
+4. Use the **Boxton** layout for your front page at **Structure > Layouts**.
+5. Add blocks to the Boxton layout's content region. Each block gets its own background color from the Block Color Sets.
+6. Set **How many blocks do you expect in the Content region of your front page?** (1–9) at **Appearance > Settings > Opera**. It controls how many color slots appear in Design Tokens. Blocks beyond that number have no background color; for more than 9 blocks, use the Configurable Block Styles module.
 
 ## Recommended modules
 
-The Opera theme settings page (**Appearance > Settings > Opera**) includes a list of
-modules that pair well with Opera, with direct links to install them. These include:
+The Opera settings page (**Appearance > Settings > Opera**) lists modules that pair well with Opera, with links to install them: Configurable Block Styles, Nice Messages, Tab Icons and Custom Breadcrumbs.
 
-- **Configurable Block Styles** — apply style presets to individual blocks
-- **Nice Messages** — improved styling for status and error messages
-- **Tab Icons** — icons on admin task tabs
-- **Custom Breadcrumbs** — control over the breadcrumb trail
+## CSS classes for site architects
 
-## Template customizations
+Add these in the Views UI under **Advanced > CSS class**.
 
-Opera overrides several of Backdrop core's layout templates to improve behavior for
-typical use cases. The most significant change from core is **collapsible sidebar regions**.
-
-In core layout templates, sidebar regions are always rendered even when empty, which
-reserves column space and narrows the main content area unnecessarily. Opera's templates
-for all sidebar layouts (Moscone, Moscone Flipped, Taylor, Taylor Flipped, Harris, and
-Simmons) check whether each sidebar region contains content before rendering it. When a
-sidebar is empty, the main content area expands to fill the full available width. In
-two-sidebar layouts, each sidebar collapses independently, so a layout with only one
-populated sidebar renders as a two-column layout rather than three.
-
-This behavior is implemented entirely in the layout templates and requires no CSS changes
-or configuration.
-
-The **Boxton layout** has a second Opera-specific template variant, `layout--boxton--front.tpl.php`,
-used on the front page. In this variant, `.l-wrapper-inner` does not carry Bootstrap's
-`container container-fluid` classes, so blocks in the content region are free to stretch
-to the full viewport width. Each block is responsible for constraining its own inner
-content via the `block--inner-wrapper container` div in `block.tpl.php`. The top region
-is also moved outside `.l-wrapper-inner` so it too can extend edge to edge. On interior
-pages the standard Boxton template is used, where `.l-wrapper-inner` applies the
-container constraint as usual.
-
-## Layout details
-
-### Front page (Boxton layout)
-- First content block: always white background, standard link colors
-- Subsequent content blocks: each gets its own background color from the Block Color Sets in
-  Design Tokens
-- The **How many blocks do you expect in the Content region of your front page?** setting
-  (1–9, at **Appearance > Settings > Opera**) controls how many color slots appear in Design
-  Tokens. Blocks beyond that number have no background color; for more than 9 blocks use the
-  Configurable Block Styles module
-
-### Block color sets
-Each color set is defined by a single background color. Text and link colors are
-automatically computed from the background's luminance — dark backgrounds get light text
-and light links; light backgrounds get dark text and standard body link colors.
-
-### Hero blocks
-Blocks using the Hero block type display with a minimum height of 450px. The hero region
-uses its own color set separate from the cycling block colors.
-
-## CSS conventions for site architects
-
-### Tag-style pill lists in Views blocks
-
-Opera automatically styles tag pill badges for two cases:
-
-1. **Taxonomy term reference fields** — any `field-type-taxonomy-term-reference` field
-   displayed on a node renders its term links as pill badges.
-2. **The built-in Tags view** — the `view-tags` block (Backdrop's default Tags view)
-   is reflowed into a matching flex pill group.
-
-If you create a custom Views block that lists taxonomy terms or other tag-like links and
-want the same pill treatment, add the CSS class `tag-list` to the view display:
-
-- Open the view in the Views UI
-- Under **Advanced → CSS class**, enter `tag-list`
-- Save the view
-
-Opera will then apply the pill badge styles to that view's output automatically.
-
-### Card grids in Views
-
-To show a view's results as cards, use the **Grid** format and add the CSS
-class `opera-cards`:
-
-- Open the view in the Views UI
-- Under **Advanced → CSS class**, enter `opera-cards`
-- Save the view
-
-Each result becomes a card with the card background color, a border and
-rounded corners (the **Cards, Tables & Panels** tokens). If the first field is
-an image, it fills the width of the card, so choose an image style at least as
-wide as the cards. A card that shows only an image (a grid of cover art, for
-example) has no space under the image. Titles in an `h2` or `h3` keep the link
-color after they've been visited. Cards in a short last row keep the same width as the others; the
-grid's minimum card width setting controls how many fit on a row.
+- **`tag-list`**: shows a view's terms or tag-like links as pill badges. Taxonomy term reference fields on content and the built-in Tags view get the pills automatically.
+- **`opera-cards`**: with the **Grid** format, shows each result as a card using the Cards, Tables & Panels tokens. An image in the first field fills the width of the card, so choose an image style at least as wide as the cards. The grid's minimum card width setting controls how many cards fit on a row.
 
 ## Sub-theming
 
-Opera is suitable as a base for a sub-theme. A sub-theme can:
+Opera works as a base theme. A sub-theme can override templates in `templates/` and component CSS in `css/component/`, change default token values with its own variables file that lists only the values it changes (see [Bats](https://backdropcms.org/project/bats) for an example), add tokens, groups or schemes through `hook_design_tokens_info_alter()`, or replace Opera's Design Token definitions with its own `tokens.inc`.
 
-- Override any template in `templates/`
-- Change Opera's default token values with its own variables file listing only the values it changes (see Bats for an example), and add tokens, groups or schemes through `hook_design_tokens_info_alter()`
-- Add its own `tokens.inc` to replace Opera's Design Token definitions completely
-- Override CSS in component files under `css/component/`
+Design rules, template details and CSS conventions are in `DESIGN.md`.
 
-## Contributing
+## Notes about use of AI
 
-The Opera theme is maintained at https://github.com/backdrop-contrib/opera.
+This theme was developed with significant assistance from AI tools (specifically Claude by Anthropic), which was used to generate code, plan features and make iterative improvements. We welcome feedback.
 
-Notes About Use of AI
----------------------
+## License
 
-This theme was developed with significant assistance from AI tools (specifically Claude by
-Anthropic). AI was used to generate code, plan features, and make iterative improvements
-throughout development. We welcome feedback.
+This project is GPL v2 software. See the LICENSE.txt file in this directory for the complete text.
 
-Pull requests and issue reports are welcome.
-
-LICENSE
----------------
-
-This project is GPL v2 software. See the LICENSE.txt file in this directory for complete text.
-
-CURRENT MAINTAINERS
----------------
+## Current maintainers
 
 - Tim Erickson (https://github.com/stpaultim/)
 
-CREDITS
----------------
+## Credits
 
 Development supported by Simplo (by Triplo) - https://simplo.site
