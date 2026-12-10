@@ -53,6 +53,26 @@
     -webkit-transform: none;
     transform: none;
   }
+
+  /* A hero in the Top region stays full width on larger screens whatever
+     layout template the page uses (not only Boxton on the front page, whose
+     template moves .l-top out of the container). Heroes in other regions stay
+     the width of their container. */
+  .l-top .block-hero {
+    left: 50%;
+    width: 100vw;
+    transform: translate(-50%, 0);
+  }
+}
+
+/* 100vw includes the vertical scrollbar, so a full-width hero is a few pixels
+   wider than the page: clip them so the page doesn't scroll sideways. clip,
+   unlike hidden, keeps position: sticky working. Only on pages with a hero in
+   the Top region (.l-top sits in .l-wrapper-inner in most templates, directly
+   in .l-wrapper in the front-page Boxton template). */
+.l-wrapper:has(> .l-top .block-hero),
+.l-wrapper:has(> .l-wrapper-inner > .l-top .block-hero) {
+  overflow-x: clip;
 }
 
 .block-hero-no-image {

@@ -14,7 +14,9 @@
 ?>
 <div class="<?php print implode(' ', $classes); ?>"<?php print backdrop_attributes($attributes); ?>>
   <?php print render($title_prefix); ?>
-  <?php if ($variables['is_front']): ?>
+  <?php // A hero gets the container on every page, so a full-width hero's text
+  // lines up with the page content. ?>
+  <?php if ($variables['is_front'] || ($block->module == 'layout' && $block->delta == 'hero')): ?>
     <div class="block--inner-wrapper container">
   <?php else: ?>
     <div class="block--inner-wrapper">
