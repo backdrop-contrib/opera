@@ -149,6 +149,25 @@ page title, main content, and footer content should all share the same `left` va
 
 ---
 
+## Layout templates
+
+Opera overrides most of core's layout templates. Two changes matter most.
+
+**Collapsible sidebars.** In core, sidebar regions always render, even when empty, which reserves column space and narrows the main content. Opera's templates for the sidebar layouts (Moscone, Moscone Flipped, Taylor, Taylor Flipped, Harris and Simmons) check whether each sidebar has content before rendering it. When a sidebar is empty, the main content expands to fill the width. In two-sidebar layouts each sidebar collapses independently, so one populated sidebar gives a two-column layout rather than three. This is done in the templates only: no CSS or configuration. (Geary, Rolph and Sutro have no sidebars.)
+
+**Boxton on the front page.** `layout--boxton--front.tpl.php` is used on the front page only. `.l-wrapper-inner` does not carry Bootstrap's `container container-fluid` classes, so blocks in the content region can stretch to the full viewport width. Each block constrains its own content through the `block--inner-wrapper container` div in `block.tpl.php`. The top region is also moved outside `.l-wrapper-inner` so it can run edge to edge. Interior pages use the standard Boxton template, where `.l-wrapper-inner` applies the container as usual.
+
+---
+
+## Front page blocks and heroes
+
+- The first content block always has a white background and standard link colors.
+- Each later content block gets its own background color from the Block Color Sets in Design Tokens. The number of slots follows the **How many blocks do you expect in the Content region of your front page?** setting (1–9); blocks beyond it have no background color.
+- A color set is a single background color. Text and link colors are calculated from its luminance: dark backgrounds get light text and links, light backgrounds get dark text and standard link colors.
+- Hero blocks have a minimum height of `30vh`. Without a custom image they use their own hero colors, separate from the block color sets.
+
+---
+
 ## CSS conventions for site architects
 
 ### Tag-style pill lists in Views blocks
@@ -159,6 +178,10 @@ For a custom Views block that lists tags or terms, add the CSS class `tag-list` 
 view configuration (*Advanced → CSS class*). Opera will apply the same pill treatment.
 
 The built-in Tags view (`view-tags`) is also supported automatically.
+
+### Card grids in Views
+
+For a view that uses the **Grid** format, add the CSS class `opera-cards` (*Advanced → CSS class*). Each result becomes a card with the card background color, a border and rounded corners (the Cards, Tables & Panels tokens). If the first field is an image, it fills the width of the card, and a card that shows only an image has no space under it. Titles in an `h2` or `h3` keep the link color after they have been visited. Cards in a short last row keep the same width as the others.
 
 ---
 
