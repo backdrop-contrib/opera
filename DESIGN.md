@@ -33,6 +33,7 @@ variables** so they automatically respect the site's configured color scheme.
 
 - Use `var(--button-bg)`, `var(--button-text)`, `var(--button-bg-hover)`
 - Use `var(--button-border-radius)` for consistent shape
+- Use `var(--button-text-transform)` on links that look like buttons (Read More and the teaser comment links), so they are capitalized like other buttons
 
 **Why:** These are part of the front-end experience. A visitor interacting with book
 navigation should see the same visual language as other buttons on the site.
@@ -58,7 +59,7 @@ whether it's a tag or an action. Keep the shapes exclusive to their roles.
 
 ### Use tokens for public-facing UI
 Anything a regular visitor interacts with should pull from Design Tokens:
-- `--button-bg`, `--button-text`, `--button-bg-hover`, `--button-border-radius`
+- `--button-bg`, `--button-text`, `--button-bg-hover`, `--button-border-radius`, `--button-text-transform`
 - `--color-primary`, `--color-primary-text`
 - `--color-card-bg`, `--color-surface-mid` (surface tints derived from primary)
 - `--color-card-text` (text on cards; cards keep it inside colored front page blocks, whose own text color is chosen for the block's background)
