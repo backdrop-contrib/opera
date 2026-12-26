@@ -13,4 +13,8 @@
   /* Mid-weight surface tint — used for borders, hover states, sidebar
    * backgrounds, and other UI chrome that should echo the primary colour. */
   --color-surface-mid: color-mix(in srgb, var(--color-primary, #6e0e0a) 12%, white);
+
+  /* Space between blocks that follow each other in a sidebar. It isn't a
+   * token, so it is set here, where Design Tokens doesn't remove it. */
+  --space-sidebar-block-gap: 1rem;
 }

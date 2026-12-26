@@ -25,3 +25,8 @@
 .l-footer {
 	margin: 0;
 }
+
+/* Space between blocks in a sidebar, none above the first or below the last. */
+.l-sidebar .block + .block {
+	margin-block-start: var(--space-sidebar-block-gap, 1rem);
+}
