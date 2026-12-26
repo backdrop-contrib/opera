@@ -35,7 +35,9 @@
   padding-top: 33px;
   margin-top: -33px;
 }
-.l-content {
+/* Space above the footer, whichever column is longer. */
+.l-content,
+.l-sidebar {
   padding-bottom: 2rem;
 }
 
